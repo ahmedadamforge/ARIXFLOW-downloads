@@ -4,7 +4,7 @@
 
 <h3 align="center">ماؤك، لمسة بلمسة.</h3>
 
-<p align="center">ARIXFLOW تطبيق لتتبع شرب الماء على أندرويد. سجّل مشروبك بلمسة، وشاهد يومك يمتلئ، وتابع عاداتك عبر الأسابيع والأشهر.</p>
+<p align="center">تطبيق ARIXFLOW لتتبع شرب الماء على أندرويد. سجّل مشروبك بلمسة، وشاهد يومك يمتلئ، وتابع عاداتك عبر الأسابيع والأشهر.</p>
 
 <p align="center"><a href="https://github.com/ahmedadamforge/ARIXFLOW-downloads/releases/latest/download/ARIXFLOW.apk"><img src="assets/download-ar.png" height="60" alt="تحميل ARIXFLOW لأندرويد"></a></p>
 
@@ -122,7 +122,7 @@
 
 بيانات الطقس من [Open-Meteo](https://open-meteo.com).
 
-> ARIXFLOW أداة للتتبع وليس نصيحة طبية. إذا حدد لك مختص صحي كمية، فاتبعها.
+> تطبيق ARIXFLOW أداة للتتبع وليس نصيحة طبية. إذا حدد لك مختص صحي كمية، فاتبعها.
 
 <br>
 
